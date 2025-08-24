@@ -1,0 +1,35 @@
+.container{
+    height: 300px;
+    width: 180px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 15px;
+    position: absolute;
+    top: 160px;
+    left: 550px;
+}
+
+.QR{
+    height: 160px ;
+    width: 160px;
+    margin: 0px  auto;
+    position: relative;
+    padding: 10px 10px 0 10px;
+    border-radius: 15px;
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+}
+h4{
+    position: relative;
+    top: 0px;
+    text-align: center;
+    font-size: 0.9rem;
+    padding: 0 10px 0 12px;
+    margin-bottom: 2px;
+}
+p{
+    font-size: 0.7rem;
+    padding: 0 10px 0 12px ;
+    opacity: 0.5;
+}
+
